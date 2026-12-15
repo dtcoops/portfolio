@@ -33,7 +33,7 @@ export function byCompletionDateDesc(
   const pa = parseCompletionDate(a.completionDate);
   const pb = parseCompletionDate(b.completionDate);
   if (!pa && !pb) return 0;
-  if (!pa) return 1;
-  if (!pb) return -1;
+  if (!pa) return -1;
+  if (!pb) return 1;
   return (pb.year * 12 + pb.month) - (pa.year * 12 + pa.month);
 }

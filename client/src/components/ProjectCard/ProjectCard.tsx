@@ -39,7 +39,7 @@ function ProjectCard({
                 <div className={style.cardBody}>
                     <header className={style.cardHeader}>
                         <h3 className={style.cardTitle}>{project.title}</h3>
-                        {year && <span className={style.cardYear}>{year}</span>}
+                        <span className={style.cardYear}>{year ?? 'Ongoing'}</span>
                     </header>
                     <section>
                         <p className={style.cardDescription}>{project.desc}</p>
