@@ -1,6 +1,7 @@
 import type { Project } from '../../types'
 
 import style from './ProjectCard.module.css';
+import { completionYear } from '../../utils/completionDate';
 
 interface ProjectCardProps {
   project: Project
@@ -15,7 +16,9 @@ function ProjectCard({
     isAdmin = false,
     onDelete 
 }: ProjectCardProps) {
-    const handleDeleteClick = (e: React.MouseEvent) => {
+    const year = completionYear(project.completionDate);
+
+    const handleDeleteClick =(e: React.MouseEvent) => {
         e.stopPropagation();
         if (window.confirm(`Delete "${project.title}"?`)) {
             onDelete?.(project.id);
@@ -34,8 +37,9 @@ function ProjectCard({
                     <img className={style.gthumbImg} src={project.thumb} alt={project.title} />
                 </div>
                 <div className={style.cardBody}>
-                    <header>
+                    <header className={style.cardHeader}>
                         <h3 className={style.cardTitle}>{project.title}</h3>
+                        {year && <span className={style.cardYear}>{year}</span>}
                     </header>
                     <section>
                         <p className={style.cardDescription}>{project.desc}</p>

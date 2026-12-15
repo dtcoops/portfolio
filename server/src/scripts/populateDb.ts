@@ -21,8 +21,8 @@ const projectsData: ProjectType[] = [
       { label: 'Libraries', value: 'Room, ViewModel, Google Maps SDK' },
       { label: 'Team', value: 'Solo' },
       { label: 'Duration', value: '4 Months' },
-      { label: 'Completion', value: '2025' },
     ],
+    completionDate: '01-2025',
     images: [
       { src: 'https://res.cloudinary.com/yjgvv5of/image/upload/v1784004889/myruns_s0kjmc.png', caption: 'MyRuns activity tracker demonstrating GPS routes using Android Studio emulator locations.' },
       { src: 'https://res.cloudinary.com/yjgvv5of/image/upload/v1784004895/myruns_start_kkpe67.png', caption: 'MyRuns application on startup. Shows Start activity with start fragment.' },
@@ -260,8 +260,8 @@ const projectsData: ProjectType[] = [
     { label: 'Libraries', value: 'Bootstrap' },
     { label: 'Team', value: 'Solo' },
     { label: 'Duration', value: '1 Month' },
-    { label: 'Completion', value: '2026' },
   ],
+  completionDate: '01-2026',
   images: [
     { src: 'https://res.cloudinary.com/yjgvv5of/image/upload/v1784004912/textbookThumb_xypnoz.png', caption: 'Textbook Gallery home page' },
     { src: 'https://res.cloudinary.com/yjgvv5of/image/upload/v1784004909/details_khk63g.png', caption: 'Textbook Gallery Details page' },
@@ -289,8 +289,8 @@ const projectsData: ProjectType[] = [
     { label: 'Libraries', value: 'Bootstrap' },
     { label: 'Team', value: 'Solo' },
     { label: 'Duration', value: '1 Month' },
-    { label: 'Completion', value: '2026' },
   ],
+  completionDate: '01-2026',
   images: [
     { src: 'https://res.cloudinary.com/yjgvv5of/image/upload/v1784004863/csvThumb_dv7stb.png', caption: 'CSV Reader Home Page.' },
     { src: 'https://res.cloudinary.com/yjgvv5of/image/upload/v1784004864/modal_ixkego.png', caption: 'Bootstrap Modal Implementation with File Reader.' },
@@ -322,8 +322,8 @@ const projectsData: ProjectType[] = [
     { label: 'API', value: 'ImgBB, JSONBin, Nominatim, Web Crypto API' },
     { label: 'Team', value: 'Solo' },
     { label: 'Duration', value: '1 Month' },
-    { label: 'Completion', value: '2026' },
   ],
+  completionDate: '01-2026',
   images: [
     { src: 'https://res.cloudinary.com/yjgvv5of/image/upload/v1784004883/lostThumb_mgbafp.png', caption: 'Tail Blazer Home Page.' },
     { src: 'https://res.cloudinary.com/yjgvv5of/image/upload/v1784004882/lostFound_grrwfd.png', caption: 'Filter by Status with related postings and pins.' },
@@ -361,8 +361,8 @@ const projectsData: ProjectType[] = [
     { label: 'Tools', value: 'Google Flow (AI image generation)' },
     { label: 'Team', value: 'Group Project (5 person)' },
     { label: 'Duration', value: '2 Month' },
-    { label: 'Completion', value: '2026' },
   ],
+  completionDate: '01-2026',
   links: [
     { label: 'Project Site', url: 'https://sites.google.com/view/robberyrush/home' },
     { label: 'Rulebook', url: 'https://sites.google.com/view/robberyrush/rules' },

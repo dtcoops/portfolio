@@ -34,6 +34,11 @@ const ProjectSchema = new Schema({
   liveUrl: { type: String },
   links: [LinkItemSchema],
   details: [DetailsSectionSchema],
+  // Format: MM-YYYY (e.g. "04-2026"). Optional so ongoing projects can omit it.
+  completionDate: {
+    type: String,
+    match: [/^(0[1-9]|1[0-2])-\d{4}$/, 'completionDate must be in MM-YYYY format'],
+  },
 });
 
 export const Project = model('Project', ProjectSchema);

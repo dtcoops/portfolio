@@ -61,7 +61,21 @@
   flex:1;
 }
 
-.cardTitle{ 
+.cardHeader{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:10px;
+}
+
+.cardYear{
+  flex-shrink:0;
+  color: var(--muted);
+  font-size:13px;
+  font-weight:600;
+}
+
+.cardTitle{
   margin:0; 
   font-size:18px; 
   font-weight:800; 

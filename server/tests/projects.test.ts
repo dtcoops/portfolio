@@ -130,3 +130,17 @@ describe('DELETE /api/projects/:id — error handling', () => {
     expect(res.status).toBe(500);
   });
 });
+
+describe('Project model completionDate', () => {
+  const base = { id: 'x', title: 'X', topic: 'personal', desc: 'd', thumb: 't' };
+
+  test.each(['04-2026', '12-2025', undefined])('accepts %s', async (completionDate) => {
+    const err = await new Project({ ...base, completionDate }).validate().catch((e) => e);
+    expect(err?.errors.completionDate).toBeUndefined();
+  });
+
+  test.each(['2026', '4-2026', '13-2026', '00-2026', '2026-04'])('rejects %s', async (completionDate) => {
+    const err = await new Project({ ...base, completionDate }).validate().catch((e) => e);
+    expect(err?.errors.completionDate).toBeDefined();
+  });
+});
