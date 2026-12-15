@@ -2,6 +2,7 @@ import { useState } from 'react';
 import type { Project, DetailsSection } from '../../types';
 
 import style from './ProjectDetail.module.css';
+import { formatCompletionDate } from '../../utils/completionDate';
 
 interface ProjectDetailProps {
   project: Project
@@ -13,6 +14,7 @@ interface ProjectDetailProps {
 function ProjectDetail({ project, isAdmin = false, onEdit, onDelete }: ProjectDetailProps) {
   const [activeImg, setActiveImg] = useState(0);
   const [lightboxOpen, setLightboxOpen] = useState(false);
+  const completion = formatCompletionDate(project.completionDate);
 
   const handleDeleteClick = () => {
     if (window.confirm(`Delete "${project.title}"?`)) {
@@ -44,6 +46,13 @@ function ProjectDetail({ project, isAdmin = false, onEdit, onDelete }: ProjectDe
             <span className={style.metaValue}>{item.value}</span>
           </div>
         ))}
+
+        {completion && (
+          <div className={style.metaItem}>
+            <span className={style.metaLabel}>Completion</span>
+            <span className={style.metaValue}>{completion}</span>
+          </div>
+        )}
 
         <div className={style.metaItem}>
           <span className={style.metaLabel}>Tags</span>

@@ -34,4 +34,5 @@ export interface Project {
   liveUrl?: string
   links?: LinkItem[]
   details?: DetailsSection[]
+  completionDate?: string | null // MM-YYYY
 }

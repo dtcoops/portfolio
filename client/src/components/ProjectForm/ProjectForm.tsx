@@ -73,6 +73,7 @@ function ProjectForm({ project, onSave, onCancel }: ProjectFormProps) {
   const [desc, setDesc] = useState(project?.desc ?? '');
   const [thumb, setThumb] = useState(project?.thumb ?? '');
   const [tagsText, setTagsText] = useState(project?.tags.join(', ') ?? '');
+  const [completionDate, setCompletionDate] = useState(project?.completionDate ?? '');
 
   const [overviewText, setOverviewText] = useState(project?.overview.join('\n') ?? '');
   const [goalsText, setGoalsText] = useState(project?.goals.join('\n') ?? '');
@@ -97,6 +98,8 @@ function ProjectForm({ project, onSave, onCancel }: ProjectFormProps) {
       images: parseImages(imagesText),
       links: parseLinks(linksText),
       details: parseDetails(detailsText),
+      // null (not undefined) so clearing the field actually removes it on update
+      completionDate: completionDate.trim() || null,
     };
 
     onSave(updatedProject);
@@ -138,6 +141,18 @@ function ProjectForm({ project, onSave, onCancel }: ProjectFormProps) {
         <label className={style.field}>
           <span className={style.label}>Tags (comma-separated)</span>
           <input className={style.input} value={tagsText} onChange={(e) => setTagsText(e.target.value)} />
+        </label>
+
+        <label className={style.field}>
+          <span className={style.label}>Completion Date (MM-YYYY) — leave blank if ongoing</span>
+          <input
+            className={style.input}
+            value={completionDate}
+            onChange={(e) => setCompletionDate(e.target.value)}
+            placeholder="04-2026"
+            pattern="(0[1-9]|1[0-2])-\d{4}"
+            title="Use MM-YYYY, e.g. 04-2026"
+          />
         </label>
 
         <label className={style.field}>
