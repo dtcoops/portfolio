@@ -23,7 +23,7 @@ function ProjectDetail({ project, isAdmin = false, onEdit, onDelete }: ProjectDe
   };
 
   return (
-    <main className={`${style.section} ${style.container} ${style.projectLayout}`}>
+    <main className={`section container ${style.projectLayout}`}>
       <aside className={style.projectMeta}>
          {isAdmin && (onEdit || onDelete) && (
           <div className={style.adminControls}>

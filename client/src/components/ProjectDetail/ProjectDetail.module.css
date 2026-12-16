@@ -49,7 +49,7 @@ li, p {
 .adminControls {
   display: flex;
   gap: 8px;
-  margin: 16px 1rem 16px;
+  margin: 16px 0;
   padding: 0 0 16px 0;
   border-bottom: 1px solid var(--border);
 }
@@ -85,7 +85,6 @@ li, p {
   flex-direction: column;
   gap: 4px;
   padding: 10px 0;
-  margin: 0 1rem;
 }
 .metaItem:not(:last-child){
   border-bottom: 1px solid var(--border);
@@ -126,7 +125,7 @@ li, p {
 /* Project figure gallery thumbnails */
 /* Figure */
 .figure{
-  margin: 18px 14px 8px;
+  margin: 18px 0 8px;
   background: var(--panel);
   border: 1px solid var(--border);
   border-radius: 16px;
@@ -190,25 +189,11 @@ li, p {
 
 .cardDescription {
   margin-bottom: 1rem;
-  padding: 0 14px;
   line-height: 1.6;
-}
-
-@media (min-width: 768px) {
-  .cardDescription {
-    padding: 0;
-  }
 }
 
 .cardGoals {
   margin-bottom: 0.5rem;
-  padding: 0 14px;
-}
-
-@media (min-width: 768px) {
-  .cardGoals {
-    padding: 0;
-  }
 }
 
 .thumbs{
@@ -248,23 +233,6 @@ li, p {
 
 .sectiontitle {
   font-weight: 600;
-  padding: 0 14px;
-}
-
-@media (min-width: 768px) {
-  .sectiontitle {
-    padding: 0;
-  }
-}
-
-.cardTitle {
-  padding: 0 14px;
-}
-
-@media (min-width: 768px) {
-  .cardTitle {
-    padding: 0;
-  }
 }
 
 .moreDetail {

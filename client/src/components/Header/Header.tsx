@@ -19,7 +19,7 @@ const topics: { label: string; value: Topic }[] = [
 function Header({ activeTopic, onTopicChange, showFilters = true, onBack, isAdminMode = false }: HeaderProps) {
   return (
     <header className={`${style.topbar} ${isAdminMode ? style.adminTopbar : ''}`}>
-        <div className={`${style.container} ${style.topbarInner}`}>
+        <div className={`container ${style.topbarInner}`}>
             <span className={style.brand}>
                 Daniel Cooper
                 {isAdminMode && <span className={style.adminBadge}>ADMIN</span>}

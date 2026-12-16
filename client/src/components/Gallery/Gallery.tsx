@@ -26,7 +26,7 @@ function Gallery({
     .sort(byCompletionDateDesc);
 
   return (
-    <main className={`${style.section} ${style.container}`}>
+    <main className="section container">
       <div className={style.gallery}>
         {isAdmin && onCreateNew && (
            <NewProjectCard onClick={onCreateNew} />

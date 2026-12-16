@@ -106,7 +106,7 @@ function ProjectForm({ project, onSave, onCancel }: ProjectFormProps) {
   };
 
   return (
-    <main className={`${style.section} ${style.container}`}>
+    <main className="section container">
       <form className={style.form} onSubmit={handleSubmit}>
         <h1 className={style.formTitle}>{project ? 'Edit Project' : 'New Project'}</h1>
 
